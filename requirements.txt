@@ -1,0 +1,18 @@
+# Core pipeline (python/cleaning.py, analysis.py, visualization.py)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+
+# Notebook (notebooks/analysis.ipynb)
+jupyter>=1.0
+ipykernel>=6.0
+nbformat>=5.9
+nbclient>=0.9
+
+# Interactive dashboards (python/dashboards.py)
+plotly>=5.18
+kaleido==0.2.1
+
+# Optional — only needed if you regenerate the ER/star-schema diagrams
+# graphviz>=0.20   (also requires the system `dot` binary: apt install graphviz)

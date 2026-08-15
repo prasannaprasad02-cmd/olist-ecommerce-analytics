@@ -1,0 +1,44 @@
+{
+  "date_range_start": "2016-09-04",
+  "date_range_end": "2018-09-03",
+  "total_orders": 98666,
+  "total_order_items": 112650,
+  "total_customers_unique_people": 95420,
+  "total_gmv_brl": 15843553.24,
+  "total_product_revenue_brl": 13591643.7,
+  "total_freight_brl": 2251909.54,
+  "average_order_value_brl": 160.58,
+  "on_time_delivery_rate_pct": 93.23,
+  "late_delivery_rate_pct": 6.77,
+  "avg_delivery_delay_days_late_only": 10.62,
+  "avg_days_purchase_to_delivery": 12.56,
+  "avg_review_score": 4.105,
+  "pct_reviews_1_2_star": 14.08,
+  "pct_reviews_4_5_star": 76.97,
+  "repeat_customer_count": 2913,
+  "cancel_unavailable_order_rate_pct": 0.47,
+  "total_sellers": 3095,
+  "total_products_sold": 32951,
+  "total_categories": 72,
+  "repeat_customer_rate_pct": 3.053,
+  "order_status_mix_pct": {
+    "delivered": 97.78,
+    "shipped": 1.12,
+    "canceled": 0.47,
+    "invoiced": 0.32,
+    "processing": 0.31,
+    "unavailable": 0.01,
+    "approved": 0.0
+  },
+  "clv": {
+    "avg_historical_clv_brl": 166.04,
+    "median_historical_clv_brl": 107.94,
+    "top10pct_customer_revenue_share_pct": 38.38
+  },
+  "delay_vs_review": {
+    "correlation_delay_vs_review_score": -0.2674,
+    "avg_review_score_on_time_orders": 4.29,
+    "avg_review_score_late_orders": 2.27,
+    "review_score_point_drop_when_late": 2.02
+  }
+}

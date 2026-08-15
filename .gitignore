@@ -1,0 +1,23 @@
+# Raw data (download separately — see data/raw/README.md)
+data/raw/*.csv
+
+# Regeneratable local SQLite database
+olist.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large regenerated intermediate files (kept gzipped in data/processed/ instead)
+data/processed/master_fact_table.csv
